@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 2830 · Historian · Coins</title><meta name="description" content="Small pieces of metal that carried empires, trade and trust in a pocket.">
+<style>
+:root{--c:#a16207;--soft:#fefce8}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--soft);color:#1c1917}
+header{background:var(--c);color:#fff;padding:1.2rem}header h1{margin:.2rem 0;font-size:1.5rem}.icon{font-size:2.2rem}
+main{max-width:960px;margin:auto;padding:1rem;display:grid;gap:1rem}section{background:#fff;border-radius:14px;padding:1rem;box-shadow:0 2px 8px #0002}
+button,select,input,textarea{font:inherit;padding:.45rem .6rem;border-radius:8px;border:1px solid #a8a29e}button{background:var(--c);color:#fff;border:0;cursor:pointer;margin:.15rem}
+button.ghost{background:#fff;color:var(--c);border:1px solid var(--c)}button.done{opacity:.45}
+.card{border:1px solid #e7e5e4;border-radius:10px;padding:.7rem;margin:.5rem 0}label{display:block;margin:.4rem 0}
+textarea{width:100%;min-height:90px}footer{text-align:center;padding:1rem;color:#57534e}
+.layout1 section{border-left:6px solid var(--c)}.layout2 section{border-top:6px solid var(--c)}
+.layout3 main{max-width:760px}.layout3 section{border-radius:4px}.layout4 section{border:2px dashed var(--c)}
+.tl{border-left:4px solid var(--c);margin-left:.6rem;padding-left:1rem}.tl div{margin:.6rem 0}
+</style></head><body class="layout0">
+<header><div class="icon">🪙</div><h1 id="h1"></h1><p id="tag"></p>
+<label>🌐 <select id="lang"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label></header>
+<main>
+<section><h2 id="toolH"></h2><div id="tool" data-tool="coins"></div></section>
+<section><h2 id="factsH"></h2><input id="q" type="search" style="width:100%"><div id="facts"></div></section>
+<section><h2 id="quizH"></h2><div id="quiz"></div><button id="check"></button> <strong id="score"></strong><div id="feedback"></div></section>
+<section><h2 id="notesH"></h2><textarea id="notes"></textarea><p id="saveNote"></p></section>
+</main><footer>ARA 2830 · <a href="https://allyxzs.github.io/ara2899/" id="home"></a></footer>
+<script>
+const D={"num": 2830, "role": 0, "theme": "coins", "kind": "log", "content": {"facts": [{"en": "The first known coins were struck in Lydia, in present-day Türkiye, about 600 BC, from electrum, a natural alloy of gold and silver.", "es": "Las primeras monedas conocidas se acuñaron en Lidia, en la actual Turquía, hacia el año 600 a. C., en electro, una aleación natural de oro y plata.", "pt": "As primeiras moedas conhecidas foram cunhadas na Lídia, na atual Turquia, por volta de 600 a.C., em electro, uma liga natural de ouro e prata."}, {"en": "Coins solved a trust problem: a stamp from an authority promised a standard weight and purity, so traders no longer had to weigh metal at every sale.", "es": "Las monedas resolvieron un problema de confianza: el sello de una autoridad prometía un peso y una pureza estándar, y los comerciantes ya no tenían que pesar el metal en cada venta.", "pt": "As moedas resolveram um problema de confiança: o carimbo de uma autoridade prometia peso e pureza padronizados, e os comerciantes não precisavam mais pesar o metal a cada venda."}, {"en": "Chinese cash coins were round with a square hole in the middle, so they could be strung together on cords in counted strings.", "es": "Las monedas chinas tipo cash eran redondas con un agujero cuadrado en el centro, para ensartarlas en cordones en cantidades contadas.", "pt": "As moedas chinesas do tipo cash eram redondas com um furo quadrado no meio, para serem enfiadas em cordões em quantidades contadas."}, {"en": "Rulers put their portraits and titles on coins, turning everyday money into propaganda that reached people who never saw the capital.", "es": "Los gobernantes ponían sus retratos y títulos en las monedas, convirtiendo el dinero cotidiano en propaganda que llegaba a quienes nunca veían la capital.", "pt": "Os governantes colocavam seus retratos e títulos nas moedas, transformando o dinheiro do dia a dia em propaganda que chegava a quem nunca via a capital."}, {"en": "When governments reduced the precious metal in coins while keeping their face value, prices tended to rise — an early form of inflation known as debasement.", "es": "Cuando los gobiernos reducían el metal precioso de las monedas manteniendo su valor nominal, los precios tendían a subir: una forma antigua de inflación llamada envilecimiento de la moneda.", "pt": "Quando os governos reduziam o metal precioso das moedas mantendo o valor de face, os preços tendiam a subir — uma forma antiga de inflação chamada de aviltamento da moeda."}, {"en": "The ridges on the edge of many modern coins descend from anti-clipping measures: they made it obvious if someone shaved precious metal off the rim.", "es": "Las estrías del borde de muchas monedas modernas descienden de medidas contra el cercenado: hacían evidente si alguien raspaba metal precioso del canto.", "pt": "As serrilhas na borda de muitas moedas modernas descendem de medidas contra o cerceio: elas tornavam óbvio se alguém raspava metal precioso da orla."}], "items": [{"detail": {"en": "Struck in Lydia about 600 BC from electrum, among the earliest coins; some bear a lion's head, a symbol of Lydian kings.", "es": "Acuñada en Lidia hacia el año 600 a. C. en electro, está entre las monedas más antiguas; algunas llevan una cabeza de león, símbolo de los reyes lidios.", "pt": "Cunhado na Lídia por volta de 600 a.C. em electro, está entre as moedas mais antigas; alguns trazem uma cabeça de leão, símbolo dos reis lídios."}, "name": {"en": "Lydian electrum stater", "es": "Estatera de electro de Lidia", "pt": "Estáter de electro da Lídia"}, "year": -600}, {"detail": {"en": "Silver coin of Athens from about the mid-5th century BC, with Athena on one side and her owl on the other; it circulated widely around the Mediterranean.", "es": "Moneda de plata de Atenas de hacia mediados del siglo V a. C., con Atenea en un lado y su búho en el otro; circuló ampliamente por el Mediterráneo.", "pt": "Moeda de prata de Atenas de cerca de meados do século V a.C., com Atena de um lado e sua coruja do outro; circulou amplamente pelo Mediterrâneo."}, "name": {"en": "Athenian owl tetradrachm", "es": "Tetradracma ateniense del búho", "pt": "Tetradracma ateniense da coruja"}, "year": -449}, {"detail": {"en": "Silver coin introduced at Rome about 211 BC during the Second Punic War; it became a backbone of Roman money for centuries.", "es": "Moneda de plata introducida en Roma hacia el año 211 a. C., durante la segunda guerra púnica; se convirtió en una base del dinero romano durante siglos.", "pt": "Moeda de prata introduzida em Roma por volta de 211 a.C., durante a Segunda Guerra Púnica; tornou-se uma base do dinheiro romano por séculos."}, "name": {"en": "Roman denarius", "es": "Denario romano", "pt": "Denário romano"}, "year": -211}, {"detail": {"en": "Round bronze coin with a square hole, introduced under the Han dynasty in 118 BC; versions of the cash-coin design lasted in China for about two thousand years.", "es": "Moneda redonda de bronce con agujero cuadrado, introducida bajo la dinastía Han en 118 a. C.; versiones del modelo cash duraron en China unos dos mil años.", "pt": "Moeda redonda de bronze com furo quadrado, introduzida sob a dinastia Han em 118 a.C.; versões do modelo cash duraram na China por cerca de dois mil anos."}, "name": {"en": "Chinese wu zhu cash coin", "es": "Moneda cash china wu zhu", "pt": "Moeda cash chinesa wu zhu"}, "year": -118}, {"detail": {"en": "Large silver coin of eight reales, authorized in Spain in 1497 and later minted in the Americas; it became a world trade coin and inspired the dollar sign traditions.", "es": "Gran moneda de plata de ocho reales, autorizada en España en 1497 y luego acuñada en América; se convirtió en moneda del comercio mundial e inspiró tradiciones del signo del dólar.", "pt": "Grande moeda de prata de oito reales, autorizada na Espanha em 1497 e depois cunhada nas Américas; tornou-se moeda do comércio mundial e inspirou tradições do sinal do dólar."}, "name": {"en": "Spanish piece of eight", "es": "Real de a ocho español", "pt": "Real de a oito espanhol"}, "year": 1497}, {"detail": {"en": "The first silver dollar struck by the United States Mint, in 1794, showing Liberty with flowing hair on the front.", "es": "El primer dólar de plata acuñado por la Casa de Moneda de Estados Unidos, en 1794, con la Libertad de cabello suelto en el anverso.", "pt": "O primeiro dólar de prata cunhado pela Casa da Moeda dos Estados Unidos, em 1794, mostrando a Liberdade com cabelos soltos no anverso."}, "name": {"en": "United States Flowing Hair dollar", "es": "Dólar Flowing Hair de Estados Unidos", "pt": "Dólar Flowing Hair dos Estados Unidos"}, "year": 1794}], "name": {"en": "Coins", "es": "Monedas", "pt": "Moedas"}, "quiz": [{"answer": 1, "options": [{"en": "In Rome", "es": "En Roma", "pt": "Em Roma"}, {"en": "In Lydia", "es": "En Lidia", "pt": "Na Lídia"}, {"en": "In Egypt", "es": "En Egipto", "pt": "No Egito"}], "q": {"en": "Where were the first known coins struck, about 600 BC?", "es": "¿Dónde se acuñaron las primeras monedas conocidas, hacia el año 600 a. C.?", "pt": "Onde foram cunhadas as primeiras moedas conhecidas, por volta de 600 a.C.?"}}, {"answer": 0, "options": [{"en": "To string them together on cords", "es": "Para ensartarlas juntas en cordones", "pt": "Para enfiá-las juntas em cordões"}, {"en": "To make them lighter to swim with", "es": "Para hacerlas más ligeras para nadar", "pt": "Para deixá-las mais leves para nadar"}, {"en": "To use them as fishing weights only", "es": "Para usarlas solo como plomos de pesca", "pt": "Para usá-las apenas como pesos de pesca"}], "q": {"en": "Why did traditional Chinese cash coins have a square hole?", "es": "¿Por qué las monedas chinas tradicionales tipo cash tenían un agujero cuadrado?", "pt": "Por que as moedas chinesas tradicionais do tipo cash tinham um furo quadrado?"}}, {"answer": 2, "options": [{"en": "Polishing old coins until they shine", "es": "Pulir monedas antiguas hasta que brillen", "pt": "Polir moedas antigas até brilharem"}, {"en": "Collecting coins from many countries", "es": "Coleccionar monedas de muchos países", "pt": "Colecionar moedas de muitos países"}, {"en": "Reducing a coin's precious-metal content while keeping its face value", "es": "Reducir el contenido de metal precioso de la moneda manteniendo su valor nominal", "pt": "Reduzir o teor de metal precioso da moeda mantendo seu valor de face"}], "q": {"en": "What is debasement?", "es": "¿Qué es el envilecimiento de la moneda?", "pt": "O que é o aviltamento da moeda?"}}], "tagline": {"en": "Small pieces of metal that carried empires, trade and trust in a pocket.", "es": "Pequeñas piezas de metal que llevaron imperios, comercio y confianza en el bolsillo.", "pt": "Pequenos pedaços de metal que carregaram impérios, comércio e confiança no bolso."}, "terms": [{"def": {"en": "The front (usually the portrait side) and the back of a coin.", "es": "El frente (normalmente el lado del retrato) y el dorso de una moneda.", "pt": "A frente (geralmente o lado do retrato) e o verso de uma moeda."}, "term": {"en": "Obverse and reverse", "es": "Anverso y reverso", "pt": "Anverso e reverso"}}, {"def": {"en": "The workshop or institution authorized to strike coins; also the act of making them.", "es": "Taller o institución autorizada para acuñar monedas; también el acto de fabricarlas.", "pt": "Oficina ou instituição autorizada a cunhar moedas; também o ato de fabricá-las."}, "term": {"en": "Mint", "es": "Casa de moneda", "pt": "Casa da moeda"}}, {"def": {"en": "A natural alloy of gold and silver used for the earliest Lydian coins.", "es": "Aleación natural de oro y plata usada en las primeras monedas lidias.", "pt": "Liga natural de ouro e prata usada nas primeiras moedas lídias."}, "term": {"en": "Electrum", "es": "Electro", "pt": "Electro"}}, {"def": {"en": "The study and collecting of coins, paper money and related objects.", "es": "Estudio y colección de monedas, papel moneda y objetos relacionados.", "pt": "Estudo e coleção de moedas, papel-moeda e objetos relacionados."}, "term": {"en": "Numismatics", "es": "Numismática", "pt": "Numismática"}}]}, "str": {"en": {"facts": "History facts", "search": "Search facts…", "quiz": "Quiz", "score": "Score", "check": "Check answers", "tool": "Theme tool", "notes": "My notes", "fav": "Favorite", "save": "Saved locally in your browser.", "correct": "Correct!", "wrong": "Not quite.", "home": "Catalog hub", "timeline": "Timeline", "bce": "BCE", "ce": "CE", "clickOrder": "Click the entries from oldest to newest.", "reset": "Reset", "wellDone": "Perfect order!", "tryAgain": "Not yet — keep going.", "yearsBetween": "Years between the two selected entries:", "pickTwo": "Pick two entries", "add": "Add", "title": "Title", "year": "Year", "detail": "Detail", "records": "My records", "remove": "Remove", "plan": "My plan", "generate": "Generate", "result": "Result", "checklist": "Checklist", "layers": "Layers, youngest first — click in that order:", "distance": "Distance (km)", "speed": "Speed (km/day)", "days": "Estimated days:", "scaleCm": "Map distance (cm)", "scaleRatio": "Scale 1 :", "realKm": "Real distance (km):", "base": "Base side (m)", "height": "Height (m)", "volume": "Volume (m³):", "slope": "Slope angle (°):", "person": "Person", "parent": "Parent / ancestor", "tradition": "Tradition", "when": "When / occasion", "coin": "Coin / piece", "origin": "Origin", "story": "Story seed", "transcribe": "Copy the term exactly:", "verify": "Verify", "exact": "Exact copy!", "differs": "Different — compare letter by letter."}, "pt": {"facts": "Fatos históricos", "search": "Buscar fatos…", "quiz": "Quiz", "score": "Pontos", "check": "Conferir respostas", "tool": "Ferramenta do tema", "notes": "Minhas notas", "fav": "Favorito", "save": "Salvo localmente no seu navegador.", "correct": "Correto!", "wrong": "Não foi dessa vez.", "home": "Hub catálogo", "timeline": "Linha do tempo", "bce": "a.C.", "ce": "d.C.", "clickOrder": "Clique nas entradas da mais antiga para a mais recente.", "reset": "Reiniciar", "wellDone": "Ordem perfeita!", "tryAgain": "Ainda não — continue.", "yearsBetween": "Anos entre as duas entradas selecionadas:", "pickTwo": "Escolha duas entradas", "add": "Adicionar", "title": "Título", "year": "Ano", "detail": "Detalhe", "records": "Meus registros", "remove": "Remover", "plan": "Meu plano", "generate": "Gerar", "result": "Resultado", "checklist": "Checklist", "layers": "Camadas, da mais recente para a mais antiga — clique nessa ordem:", "distance": "Distância (km)", "speed": "Velocidade (km/dia)", "days": "Dias estimados:", "scaleCm": "Distância no mapa (cm)", "scaleRatio": "Escala 1 :", "realKm": "Distância real (km):", "base": "Lado da base (m)", "height": "Altura (m)", "volume": "Volume (m³):", "slope": "Ângulo de inclinação (°):", "person": "Pessoa", "parent": "Pai/mãe ou ancestral", "tradition": "Tradição", "when": "Quando / ocasião", "coin": "Moeda / peça", "origin": "Origem", "story": "Semente de história", "transcribe": "Copie o termo exatamente:", "verify": "Verificar", "exact": "Cópia exata!", "differs": "Diferente — compare letra a letra."}, "es": {"facts": "Datos históricos", "search": "Buscar datos…", "quiz": "Cuestionario", "score": "Puntos", "check": "Revisar respuestas", "tool": "Herramienta del tema", "notes": "Mis notas", "fav": "Favorito", "save": "Guardado localmente en tu navegador.", "correct": "¡Correcto!", "wrong": "No es esa.", "home": "Hub catálogo", "timeline": "Línea de tiempo", "bce": "a. C.", "ce": "d. C.", "clickOrder": "Haz clic en las entradas de la más antigua a la más reciente.", "reset": "Reiniciar", "wellDone": "¡Orden perfecto!", "tryAgain": "Todavía no — sigue.", "yearsBetween": "Años entre las dos entradas elegidas:", "pickTwo": "Elige dos entradas", "add": "Añadir", "title": "Título", "year": "Año", "detail": "Detalle", "records": "Mis registros", "remove": "Quitar", "plan": "Mi plan", "generate": "Generar", "result": "Resultado", "checklist": "Lista", "layers": "Capas, de la más reciente a la más antigua — haz clic en ese orden:", "distance": "Distancia (km)", "speed": "Velocidad (km/día)", "days": "Días estimados:", "scaleCm": "Distancia en el mapa (cm)", "scaleRatio": "Escala 1 :", "realKm": "Distancia real (km):", "base": "Lado de la base (m)", "height": "Altura (m)", "volume": "Volumen (m³):", "slope": "Ángulo de inclinación (°):", "person": "Persona", "parent": "Padre/madre o ancestro", "tradition": "Tradición", "when": "Cuándo / ocasión", "coin": "Moneda / pieza", "origin": "Origen", "story": "Semilla de historia", "transcribe": "Copia el término exactamente:", "verify": "Verificar", "exact": "¡Copia exacta!", "differs": "Diferente — compara letra a letra."}}, "toolTitle": {"en": "Coin collection log", "pt": "Registro de coleção de moedas", "es": "Registro de colección de monedas"}, "roleNames": {"en": "Historian", "pt": "Historiador", "es": "Historiador"}};
+const NS='ara2830:';
+let lang=localStorage.getItem(NS+'lang')||'en';
+const $=id=>document.getElementById(id);
+const S=()=>D.str[lang], C=()=>D.content;
+const fmtY=y=>y<0?Math.abs(y)+' '+S().bce:y+' '+S().ce;
+const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function timelineHTML(){return '<div class="tl">'+[...C().items].sort((a,b)=>a.year-b.year).map(i=>`<div><strong>${fmtY(i.year)}</strong> — ${escH(i.name[lang])}<br><small>${escH(i.detail[lang])}</small></div>`).join('')+'</div>'}
+function tool(){
+ const el=$('tool'), k=D.kind;
+ if(k==='timeline'){
+  const order=[...C().items.keys()].sort((a,b)=>C().items[a].year-C().items[b].year);
+  let picked=[];
+  el.innerHTML=`<p>${S().clickOrder}</p><div id="btns"></div><p id="msg"></p><button id="rst" class="ghost">${S().reset}</button>
+  <h3>${S().timeline}</h3>${timelineHTML()}
+  <h3>${S().pickTwo}</h3><select id="a">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${fmtY(i.year)})</option>`).join('')}</select>
+  <select id="b">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${fmtY(i.year)})</option>`).join('')}</select>
+  <p id="diff"></p>`;
+  const shuffled=[...C().items.keys()].sort(()=>0.5-Math.random());
+  const draw=()=>{$('btns').innerHTML=shuffled.map(x=>`<button data-x="${x}" class="${picked.includes(x)?'done':''}">${escH(C().items[x].name[lang])}</button>`).join('');
+   $('btns').querySelectorAll('button').forEach(b=>b.onclick=()=>{const x=+b.dataset.x;if(picked.includes(x))return;picked.push(x);
+    $('msg').textContent=picked.length<order.length?S().tryAgain:(JSON.stringify(picked)===JSON.stringify(order)?S().wellDone:S().tryAgain);draw()})};
+  draw();$('rst').onclick=()=>{picked=[];$('msg').textContent='';draw()};
+  const upd=()=>{$('diff').textContent=S().yearsBetween+' '+Math.abs(C().items[$('a').value].year-C().items[$('b').value].year)};
+  $('a').onchange=upd;$('b').onchange=upd;$('b').selectedIndex=C().items.length-1;upd();
+ }
+ else if(k==='plan'){
+  const done=JSON.parse(localStorage.getItem(NS+'plan')||'[]');
+  el.innerHTML=`<label>${S().title} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${fmtY(i.year)})</option>`).join('')}</select></label>
+  <div class="card" id="selInfo"></div><h3>${S().checklist}</h3>`+
+  C().terms.map((t,x)=>`<label><input type="checkbox" class="ck" value="${x}" ${done.includes(x)?'checked':''}> <strong>${escH(t.term[lang])}</strong> — ${escH(t.def[lang])}</label>`).join('')+
+  `<button id="gen">${S().generate}</button><div class="card" id="out"></div>`;
+  const info=()=>{const i=C().items[$('sel').value];$('selInfo').innerHTML=`<strong>${escH(i.name[lang])}</strong> (${fmtY(i.year)})<br>${escH(i.detail[lang])}`};
+  $('sel').onchange=info;info();
+  el.querySelectorAll('.ck').forEach(x=>x.onchange=()=>localStorage.setItem(NS+'plan',JSON.stringify([...el.querySelectorAll('.ck:checked')].map(y=>+y.value))));
+  $('gen').onclick=()=>{const i=C().items[$('sel').value];const steps=[...el.querySelectorAll('.ck:checked')].map(y=>C().terms[y.value].term[lang]);
+   $('out').textContent=S().plan+': '+i.name[lang]+' ('+fmtY(i.year)+') — '+steps.join(' → ')};
+ }
+ else if(k==='log'){
+  el.innerHTML=`<label>${S().title} <input id="t1"></label><label>${S().year} <input id="t2" type="number"></label>
+  <label>${S().detail} <input id="t3"></label><button id="add">${S().add}</button><h3>${S().records}</h3><ul id="list"></ul>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.t)}</strong> ${r.y?fmtY(+r.y):''} — ${escH(r.d)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'log',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   a.push({t:$('t1').value,y:$('t2').value,d:$('t3').value});localStorage.setItem(NS+'log',JSON.stringify(a));$('t1').value=$('t2').value=$('t3').value='';draw()};
+  draw();
+ }
+ else if(k==='scale'){
+  el.innerHTML=`<label>${S().scaleCm} <input id="cm" type="number" value="5" min="0" step="0.1"></label>
+  <label>${S().scaleRatio} <input id="ratio" type="number" value="1000000" min="1"></label><p id="out"></p>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const upd=()=>{$('out').textContent=S().realKm+' '+(($('cm').value*$('ratio').value)/100000).toLocaleString()};
+  $('cm').oninput=upd;$('ratio').oninput=upd;upd();
+ }
+ else if(k==='geometry'){
+  el.innerHTML=`<label>${S().base} <input id="base" type="number" value="230" min="1"></label>
+  <label>${S().height} <input id="h" type="number" value="147" min="1"></label><p id="out"></p>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const upd=()=>{const b=+$('base').value,h=+$('h').value;const vol=(b*b*h/3).toLocaleString(undefined,{maximumFractionDigits:0});
+   const ang=(Math.atan(h/(b/2))*180/Math.PI).toFixed(1);$('out').textContent=S().volume+' '+vol+' · '+S().slope+' '+ang};
+  $('base').oninput=upd;$('h').oninput=upd;upd();
+ }
+ else if(k==='voyage'){
+  el.innerHTML=`<label>${S().distance} <input id="dist" type="number" value="6000" min="0"></label>
+  <label>${S().speed} <input id="spd" type="number" value="150" min="1"></label><p id="out"></p>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const upd=()=>{$('out').textContent=S().days+' '+Math.ceil($('dist').value/Math.max(1,$('spd').value))};
+  $('dist').oninput=upd;$('spd').oninput=upd;upd();
+ }
+ else if(k==='transcribe'){
+  const t=C().terms[Math.floor(Math.random()*C().terms.length)];
+  el.innerHTML=`<p>${S().transcribe}</p><div class="card"><strong id="target">${escH(t.term[lang])}</strong><br><small>${escH(t.def[lang])}</small></div>
+  <input id="inp" style="width:100%"><button id="ver">${S().verify}</button><p id="out"></p><h3>${S().timeline}</h3>${timelineHTML()}`;
+  $('ver').onclick=()=>{$('out').textContent=$('inp').value.trim()===t.term[lang]?S().exact:S().differs};
+ }
+ else if(k==='strata'){
+  const layers=[...C().items].sort((a,b)=>b.year-a.year);let picked=[];
+  el.innerHTML=`<p>${S().layers}</p><div id="btns"></div><p id="msg"></p><button id="rst" class="ghost">${S().reset}</button><h3>${S().timeline}</h3>${timelineHTML()}`;
+  const shuffled=[...layers].sort(()=>0.5-Math.random());
+  const draw=()=>{$('btns').innerHTML=shuffled.map(i=>`<button data-n="${escH(i.name.en)}" class="${picked.includes(i.name.en)?'done':''}">${escH(i.name[lang])}</button>`).join('');
+   $('btns').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(picked.includes(b.dataset.n))return;picked.push(b.dataset.n);
+    const ok=JSON.stringify(picked)===JSON.stringify(layers.slice(0,picked.length).map(i=>i.name.en));
+    $('msg').textContent=picked.length===layers.length&&ok?S().wellDone:S().tryAgain;draw()})};
+  draw();$('rst').onclick=()=>{picked=[];$('msg').textContent='';draw()};
+ }
+ else if(k==='story'){
+  el.innerHTML=`<label>${S().title} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])}</option>`).join('')}</select></label>
+  <button id="gen">${S().generate}</button><div class="card" id="out"></div>`;
+  $('gen').onclick=()=>{const i=C().items[$('sel').value];const t=C().terms[Math.floor(Math.random()*C().terms.length)];
+   const f=C().facts[Math.floor(Math.random()*C().facts.length)][lang];
+   $('out').textContent=S().story+': '+i.name[lang]+' ('+fmtY(i.year)+'). '+i.detail[lang]+' '+t.term[lang]+': '+t.def[lang]+' '+f};
+ }
+}
+function render(){
+ document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('lang').value=lang;
+ $('h1').textContent=`ARA ${D.num} · ${D.roleNames[lang]} · ${C().name[lang]}`;$('tag').textContent=C().tagline[lang];
+ $('toolH').textContent=S().tool+': '+D.toolTitle[lang];$('factsH').textContent=S().facts;$('q').placeholder=S().search;
+ $('quizH').textContent=S().quiz;$('check').textContent=S().check;$('notesH').textContent=S().notes;$('saveNote').textContent=S().save;$('home').textContent=S().home;
+ const favs=JSON.parse(localStorage.getItem(NS+'favs')||'[]');
+ const drawFacts=()=>{const q=$('q').value.toLowerCase();$('facts').innerHTML=C().facts.map((f,i)=>({f,i})).filter(x=>x.f[lang].toLowerCase().includes(q)).map(x=>`<div class="card">${escH(x.f[lang])} <button data-fav="${x.i}">${favs.includes(x.i)?'★':'☆'} ${S().fav}</button></div>`).join('');
+  $('facts').querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fav;const a=JSON.parse(localStorage.getItem(NS+'favs')||'[]');const j=a.indexOf(i);j<0?a.push(i):a.splice(j,1);localStorage.setItem(NS+'favs',JSON.stringify(a));render()})};
+ $('q').oninput=drawFacts;drawFacts();
+ $('quiz').innerHTML=C().quiz.map((qq,i)=>`<div class="card"><p>${escH(qq.q[lang])}</p>${qq.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${escH(o[lang])}</label>`).join('')}</div>`).join('');
+ $('score').textContent=S().score+': '+(localStorage.getItem(NS+'score')||'0');
+ tool();
+}
+$('check').onclick=()=>{let sc=0;const fb=C().quiz.map((qq,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);const ok=sel&&+sel.value===qq.answer;if(ok)sc++;return (i+1)+'. '+(ok?S().correct:S().wrong)});localStorage.setItem(NS+'score',sc);$('score').textContent=S().score+': '+sc+'/3';$('feedback').innerHTML=fb.join('<br>')};
+$('lang').onchange=e=>{lang=e.target.value;localStorage.setItem(NS+'lang',lang);render()};
+$('notes').value=localStorage.getItem(NS+'notes')||'';$('notes').oninput=e=>localStorage.setItem(NS+'notes',e.target.value);
+render();
+</script></body></html>
